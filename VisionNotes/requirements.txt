@@ -1,0 +1,26 @@
+torch>=2.0.0
+torchvision>=0.15.0
+datasets>=2.14.0
+Pillow>=10.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+transformers>=4.37.0
+optimum[onnxruntime]
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
+# Optional but recommended for better handwritten text recognition:
+# easyocr>=1.7.0  # Install with: pip install easyocr
+# CRAFT text detection (used with TrOCR for better accuracy):
+craft-text-detector>=0.4.2  # Install with: pip install craft-text-detector
+# NLTK for dictionary validation:
+nltk>=3.8.0  # Install with: pip install nltk
+# Pix2Text for robust layout + math/text recognition:
+pix2text>=1.1.4  # Install with: pip install pix2text
+# For pretrained models (no training required)
+# Just install and use!
+# optimum[onnxruntime] is required for handwritten_im2latex.py (pix2text-mfr model)
+# opencv-python is required for page_segmenter.py
+# matplotlib and jupyter are required for VisionNotes_demo.ipynb
+# easyocr is recommended for iteration5_demo.ipynb (better handwritten text recognition)
+
